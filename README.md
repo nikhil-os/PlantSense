@@ -5,3 +5,11 @@ The **Smart Indoor Plant Care System** is an innovative IoT and AI-based solutio
 
 This project was built to simplify plant care for individuals who may lack time or knowledge about maintaining indoor plants. The system promotes sustainable, automated plant care and reduces water wastage by providing only the necessary amount of water based on real-time data.
 
+## Features
+
+- **Automated Watering**: Detects soil moisture levels and triggers the water pump to irrigate when moisture falls below a set threshold.
+- **Light Control**: Monitors ambient light and automatically turns on LED grow lights if natural light is insufficient for plant growth.
+- **Real-Time Environmental Monitoring**: Tracks temperature and humidity using sensors, providing insights into the plant’s growing environment.
+- **Cloud-Based Monitoring** (optional): Real-time sensor data can be uploaded to a cloud platform for remote monitoring and notifications.
+- **AI-Powered Health Monitoring** (optional): Use AI to analyze images of plants and detect potential health issues like disease or pests.
+
