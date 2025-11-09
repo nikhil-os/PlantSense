@@ -13,3 +13,12 @@ This project was built to simplify plant care for individuals who may lack time 
 - **Cloud-Based Monitoring** (optional): Real-time sensor data can be uploaded to a cloud platform for remote monitoring and notifications.
 - **AI-Powered Health Monitoring** (optional): Use AI to analyze images of plants and detect potential health issues like disease or pests.
 
+## Hardware Components
+
+- **SIPEED MAXDUINO IoT Kit**: Microcontroller for controlling the system and interfacing with sensors and actuators.
+- **Soil Moisture Sensor**: Measures the moisture level in the soil to determine when watering is needed.
+- **DHT11/DHT22 Temperature & Humidity Sensor**: Monitors environmental conditions around the plant.
+- **LDR (Light Dependent Resistor)**: Measures ambient light intensity to control grow lights.
+- **Water Pump & Relay Module**: Automatically waters the plant when moisture levels are low.
+- **LED Grow Lights**: Provides supplementary light when natural light is insufficient.
+
