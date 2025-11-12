@@ -22,3 +22,9 @@ This project was built to simplify plant care for individuals who may lack time 
 - **Water Pump & Relay Module**: Automatically waters the plant when moisture levels are low.
 - **LED Grow Lights**: Provides supplementary light when natural light is insufficient.
 
+## Circuit Diagram
+
+![Circuit Diagram](diagrams/circuit_diagram.png)
+
+The circuit diagram illustrates how the various sensors and actuators are connected to the SIPEED MAXDUINO. The soil moisture sensor, DHT11/DHT22, LDR, relay module, and water pump are all interfaced with the microcontroller to enable automatic plant care.
+
