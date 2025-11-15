@@ -28,3 +28,26 @@ This project was built to simplify plant care for individuals who may lack time 
 
 The circuit diagram illustrates how the various sensors and actuators are connected to the SIPEED MAXDUINO. The soil moisture sensor, DHT11/DHT22, LDR, relay module, and water pump are all interfaced with the microcontroller to enable automatic plant care.
 
+## Code Explanation
+
+The system's functionality is driven by the code uploaded to the SIPEED MAXDUINO. Here's a breakdown of the key components:
+
+- **Sensor Data Acquisition**: The soil moisture sensor, DHT11/DHT22, and LDR are read periodically to gather real-time data.
+  
+  ```cpp
+  int soil_moisture = analogRead(A0);
+  int light_level = analogRead(A1);
+  float temperature = dht.readTemperature();
+  float humidity = dht.readHumidity();
+  ```
+
+- **Watering Logic**: Based on the soil moisture level, the system decides whether to activate the water pump.
+  
+  ```cpp
+  if (soil_moisture < moisture_threshold) {
+      digitalWrite(pump_pin, HIGH);  // Turn on water pump
+  } else {
+      digitalWrite(pump_pin, LOW);   // Turn off water pump
+  }
+  ```
+
