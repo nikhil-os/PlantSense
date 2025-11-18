@@ -51,3 +51,19 @@ The system's functionality is driven by the code uploaded to the SIPEED MAXDUINO
   }
   ```
 
+- **Light Control**: The system turns on the grow lights if the ambient light level is below a threshold.
+  
+  ```cpp
+  if (light_level < light_threshold) {
+      digitalWrite(light_pin, HIGH);  // Turn on grow light
+  } else {
+      digitalWrite(light_pin, LOW);   // Turn off grow light
+  }
+  ```
+
+- **Real-Time Monitoring**: The sensor data can be sent to the cloud for remote monitoring and analysis (optional feature).
+  
+  ```cpp
+  // Code to send data to cloud (Firebase, etc.) can be added here
+  ```
+
