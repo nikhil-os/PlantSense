@@ -67,3 +67,17 @@ The system's functionality is driven by the code uploaded to the SIPEED MAXDUINO
   // Code to send data to cloud (Firebase, etc.) can be added here
   ```
 
+## Working Demonstration
+
+**Step 1: Initial Setup**  
+Once the hardware is assembled and the code is uploaded to the SIPEED MAXDUINO, the system starts by monitoring the soil moisture, light, temperature, and humidity levels.
+
+**Step 2: Automated Watering**  
+When the soil moisture sensor detects that the moisture level is below the specified threshold, the water pump automatically waters the plant. This process is stopped once the soil reaches an optimal moisture level.
+
+**Step 3: Light Adjustment**  
+If the ambient light is insufficient for the plant's growth, the grow lights are activated, ensuring the plant receives adequate light for photosynthesis.
+
+**Step 4: Real-Time Data Visualization**  
+(optional) The data from all the sensors is uploaded to the cloud for real-time visualization and monitoring. Users can receive notifications when the plant needs attention.
+
