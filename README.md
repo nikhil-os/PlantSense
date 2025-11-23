@@ -81,3 +81,9 @@ If the ambient light is insufficient for the plant's growth, the grow lights are
 **Step 4: Real-Time Data Visualization**  
 (optional) The data from all the sensors is uploaded to the cloud for real-time visualization and monitoring. Users can receive notifications when the plant needs attention.
 
+## Images of the Project
+
+- **Initial Hardware Setup**: ![Hardware Setup](images/setup.jpg)
+- **Wiring Connections**: ![Wiring Connections](images/wiring.jpg)
+- **System in Action**: ![System in Action](images/demo.jpg)
+
