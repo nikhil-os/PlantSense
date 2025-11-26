@@ -87,3 +87,27 @@ If the ambient light is insufficient for the plant's growth, the grow lights are
 - **Wiring Connections**: ![Wiring Connections](images/wiring.jpg)
 - **System in Action**: ![System in Action](images/demo.jpg)
 
+## Installation & Setup
+
+### 1. Clone the repository:
+```bash
+git clone https://github.com/yourusername/Smart-Indoor-Plant-Care-System.git
+```
+
+### 2. Open the `main_code.ino` file:
+- Open the source code in the Arduino IDE.
+- Install necessary libraries such as `DHT` for temperature and humidity sensors.
+- Modify the threshold values for soil moisture and light intensity as per your plant's requirements.
+
+### 3. Upload the code to the SIPEED MAXDUINO:
+- Connect the SIPEED MAXDUINO to your computer via USB.
+- Upload the code using the Arduino IDE.
+
+### 4. Assemble the hardware:
+- Follow the circuit diagram and connect the sensors, relay module, and water pump to the SIPEED MAXDUINO.
+- Power the components and place the sensors in the soil of your plant.
+
+### 5. Monitor your plant:
+- The system will automatically water the plant and adjust lighting based on real-time data.
+- (Optional) Set up cloud integration for remote monitoring.
+
