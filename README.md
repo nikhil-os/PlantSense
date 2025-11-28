@@ -111,3 +111,21 @@ git clone https://github.com/yourusername/Smart-Indoor-Plant-Care-System.git
 - The system will automatically water the plant and adjust lighting based on real-time data.
 - (Optional) Set up cloud integration for remote monitoring.
 
+## Future Enhancements
+
+- **AI-Powered Plant Health Monitoring**: Integrating a camera and AI models to analyze plant images for detecting diseases or pests.
+- **Mobile App**: Develop a mobile app for easier real-time monitoring and control of the plant care system.
+- **Energy Efficiency**: Incorporating solar power to make the system more energy-efficient.
+
+## License
+
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
+
+---
+
+### Additional Tips:
+- Include all images of the hardware in action and provide detailed circuit diagrams.
+- Ensure all sensor data and cloud integration are working properly before demonstrating.
+- Keep the README updated with any future developments or improvements you make to the system.
+
+Let me know if you need more details on any part!
